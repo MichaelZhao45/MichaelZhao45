@@ -3,7 +3,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=michaelzhao45&label=Profile%20views&color=0e75b6&style=flat" alt="michaelzhao45" /> </p>
 
-- 🔭 I’m currently **Studying for COMPTIA A+ Certificate**
+- 🔭 I’m currently **Working and gaining valuable experience**
 
 - 🌱 I’m currently learning **Information Technology**
 
