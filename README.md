@@ -7,8 +7,6 @@
 
 - 🌱 I’m currently learning **Information Technology**
 
-- 📫 How to reach me **Michaelzhao4567@gmail.com**
-
 - ⚡ Fun fact **I have a minor in Game Development!**
 
 <h3 align="left">Connect with me:</h3>
